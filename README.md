@@ -110,7 +110,7 @@ gofmt -l .            # must print nothing
 go vet ./...
 ```
 
-Requires Go 1.25 or newer.
+Requires Go 1.26 or newer.
 
 ## Deployment notes
 

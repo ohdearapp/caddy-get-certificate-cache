@@ -5,7 +5,7 @@ welcome.
 
 ## Development
 
-Requires Go 1.25 or newer.
+Requires Go 1.26 or newer.
 
 ```bash
 go test ./...        # run the tests
